@@ -1,0 +1,16 @@
+
+# macOS
+.DS_Store
+
+# VSCode temp
+tempCodeRunnerFile.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# datasets / large folders
+2WikiMultihopQA/
